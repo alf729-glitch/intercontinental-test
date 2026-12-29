@@ -1,0 +1,524 @@
+{
+  "brand": {
+    "name": {
+      "en": "Intercontinental Group Holdings Ltd.",
+      "tc": "寰亞洲立集團有限公司",
+      "sc": "寰亚洲立集团有限公司"
+    },
+    "shortName": {
+      "en": "IGHL",
+      "tc": "寰亞洲立集團",
+      "sc": "寰亚洲立集团"
+    },
+    "heroTitle": {
+      "en": "Pioneering Entertainment Excellence Since 1969",
+      "tc": "始於 1969 年・香港多元化影視娛樂先鋒",
+      "sc": "始于 1969 年・香港多元化影视娱乐先锋"
+    },
+    "heroSubtitle": {
+      "en": "A diversified multimedia entertainment group spanning film distribution, cinema operations, advertising & production, and digital media.",
+      "tc": "業務涵蓋電影發行、戲院營運、廣告宣傳製作及數碼媒體的多元化影視娛樂集團（麗新集團成員）。",
+      "sc": "业务涵盖电影发行、戏院营运、广告宣传制作及数码媒体的多元化影视娱乐集团（丽新集团成员）。"
+    },
+    "superBrandTitle": {
+      "en": "Hong Kong Super Brand",
+      "tc": "香港超級品牌",
+      "sc": "香港超级品牌"
+    },
+    "superBrandDesc": {
+      "en": "Intercontinental Group was selected by Hong Kong Television Broadcasting Limited (TVB) as the \"Hong Kong Super Brand\" of the Hong Kong entertainment industry in 2004, because of its high consumer recognition and long history of experience in the industry. A 30-min TV programme was produced and broadcasted by TVB with the theme to promote the diversified business profile of the Group and its achievements to the mass public.",
+      "tc": "洲立集團憑其在集界的廣泛知名度及豐富經驗，榮獲香港電視廣播有限公司 (TVB) 選為「香港名牌」，印證了洲立集團在香港娛樂事業中的翹楚地位。TVB特別製作作了一個半小時節目，向觀眾介紹洲立集團的卓越成就及多元化服務。這裡提供節目精華片段重溫。",
+      "sc": "洲立集团凭其在集界的广泛知名度及丰富经验，荣获香港电视广播有限公司 (TVB) 选为「香港名牌」，印证了洲立集团在香港娱乐事业中的翘楚地位。TVB特别制作作了一个半小时节目，向观众介绍洲立集团的卓越成就及多元化服务。这里提供节目精华片段重温。"
+    },
+    "footerCopyright": {
+      "en": "© Intercontinental Group Holdings Ltd. All Rights Reserved.",
+      "tc": "© 寰亞洲立集團有限公司 版權所有",
+      "sc": "© 寰亚洲立集团有限公司 版权所有"
+    }
+  },
+  "subsidiaries": [
+    {
+      "id": "ighl",
+      "code": "IGHL",
+      "name": {
+        "en": "Intercontinental Group Holdings Ltd.",
+        "tc": "寰亞洲立集團有限公司",
+        "sc": "寰亚洲立集团有限公司"
+      },
+      "tagline": {
+        "en": "Group Headquarters & Diversified Entertainment",
+        "tc": "集團總部・多元化影視娛樂企業",
+        "sc": "集团总部・多元化影视娱乐企业"
+      },
+      "paragraphs": {
+        "en": [
+          "INTERCONTINENTAL GROUP HOLDINGS LIMITED",
+          "Intercontinental Film Distributors (HK) Ltd. was formed in 1969 as a film producer/distributor/sales agent and immediately pioneered the distribution of western films into the Asian market. Quickly, the company grew to include film distribution, cinema operations and full service advertising. This success led to the establishment of Intercontinental Group Holdings Ltd in 1996.",
+          "Over the course of 56 years, the Intercontinental Group has blossomed into a diversified multimedia entertainment enterprise with wide-ranging business interests, a wealth of human talent, and substantial material resources. Today, Intercontinental Group is an organization with over 300 employees with a turnover in the HK$400 million range. Its businesses include film-related product distribution, cinema operations, advertising and e-commerce trading and peripheral product sales.",
+          "In August 2013, eSun Holdings Limited invested in a majority share with the Intercontinental Group. eSun Holdings Limited is a member of the Lai Sun Group and a listed company in Hong Kong. Its principal businesses include music production and distribution, artiste management, production and distribution of television programs, film and video format products.",
+          "The companies now operating under the Intercontinental Group banner are:",
+          "Intercontinental Film Distributors (HK) Ltd. (IFDL)",
+          "Multiplex Cinema Limited (MCL)",
+          "Perfect Advertising and Production Company Ltd. (PAPC)",
+          "Intertainment Ltd. (IL)",
+          "Intercontinental Interactive Limited"
+        ],
+        "tc": [
+          "寰亞洲立集團有限公司 ─ 娛樂業發展先鋒",
+          "洲立影片發行（香港）有限公司成立於1969年，主要為電影作監製、發行及銷售代理，更率先把西方電影引進亞洲市場。其後業務迅速拓展至電影相關產品發行、戲院營運及全面的廣告業務等方面。洲立影片的成功加快了擴展公司其他發行部門的步伐，亦因此促使了母公司洲立集團有限公司的成立。經過56年的努力，洲立集團成為了一間業務全面、人才鼎盛，而且資源豐富的多元化影視娛樂企業。時至今日，集團擁有員工超過300名，每年營業額達4億港元，業務包括電影相關產品發行、戲院營運、產品推廣服務、 電玩遊戲發行、網上貿易及周邊產品銷售。",
+          "豐德麗控股有限公司 正式成為洲立集團的主要股東. 豐德麗控股是 麗新集團 成員並為香港上市公司, 主要業務包括音樂製作及發行、藝人管理、以及電影製作及發行等。",
+          "作為麗新集團最新成員, 洲立集團亦正式易名為寰亞洲立集團有限公司。"
+        ],
+        "sc": [
+          "寰亚洲立集团有限公司 ─ 娱乐业发展先锋",
+          "洲立影片发行（香港）有限公司成立于1969年，主要为电影作监制、发行及销售代理，更率先把西方电影引进亚洲市场。其后业务迅速拓展至电影相关产品发行、戏院营运及全面的广告业务等方面。洲立影片的成功加快了扩展公司其他发行部门的步伐，亦因此促使了母公司洲立集团有限公司的成立。经过56年的努力，洲立集团成为了一间业务全面、人才鼎盛，而且资源丰富的多元化影视娱乐企业。时至今日，集团拥有员工超过300名，每年营业额达4亿港元，业务包括电影相关产品发行、戏院营运、产品推广服务、 电玩游戏发行、网上贸易及周边产品销售。",
+          "丰德丽控股有限公司 正式成为洲立集团的主要股东. 丰德丽控股是 丽新集团 成员并为香港上市公司, 主要业务包括音乐制作及发行、艺人管理、以及电影制作及发行等。",
+          "作为丽新集团最新成员, 洲立集团亦正式易名为寰亚洲立集团有限公司。"
+        ]
+      },
+      "website": ""
+    },
+    {
+      "id": "ifdl",
+      "code": "IFDL",
+      "name": {
+        "en": "Intercontinental Film Distributors (H.K.) Ltd.",
+        "tc": "洲立影片發行（香港）有限公司",
+        "sc": "洲立影片发行（香港）有限公司"
+      },
+      "tagline": {
+        "en": "Leading Theatrical Film Distribution Since 1969",
+        "tc": "香港領導地位電影發行商・派拉蒙影片代理",
+        "sc": "香港领导地位电影发行商・派拉蒙影片代理"
+      },
+      "paragraphs": {
+        "en": [
+          "Intercontinental Film Distributors (H.K.) Limited (IFDL) is a leading film distribution company with a time-honored tradition of excellence. Founded on 11 November 1969, it has released over 1,800 feature films to date in Hong Kong.",
+          "IFDL is the sole sub-distributor in Hong Kong and Macau for Paramount Pictures International. Other than Hollywood and foreign films, IFDL also distributes many Hong Kong and China productions, including Chinese films produced by Media Asia. It also acquires quality independent productions from all over the world including US, Europe, Japan, South Korea and Thailand, etc. Furthermore, the company has obtained distribution rights for animation films by Japan and world’s renowned Studio Ghibli founded by Hayao Miyazaki, including titles like “Ponyo On The Cliff By The Sea” and “The Boy and The Heron”, etc.",
+          "Every year IFDL releases around 30 films and has always been one of the top distributors in the local market. Box-office hits from Paramount Pictures included “Top Gun Maverick”, “Mission Impossible: Final Reckoning”, “Sonic The Hedgehog ” and “A Quiet Place” series, etc.",
+          "In recent years, IFDL has successfully secured the distribution of many high quality Chinese films such as “Dear You”, “Twilight of The Warriors : Walled In”, etc. It also released many commercial independent foreign films including “Hunger Game”, “Godzilla Minus Zero” and “Doraemon The Movie : New Nobita and The Castle of Undersea Devil”, etc. With its many years of experience in the industry, IFDL has strengthened expertise in all aspects of theatrical and ancillary rights distribution. The company has become a well-known market participant at major film markets and festivals including Cannes Film Festival, American Film Market, Busan Film Festival and Tokyo International Film Festival. Once a film has been acquired, IFDL takes all measures to bring the film to the screen in its best form. From translation and subtitling or dubbing, to negotiating placement with cinema exhibitors and marketing campaign of the film, its expertise results in nothing less than a successful run at the box office. Once it has been screened, IFDL maximizes the potential of every film by releasing them through an entire range of distribution channels that include video, pay-per-view, free TV, etc. This ensures that each title gets its best distribution channel throughout the span of its rights period."
+        ],
+        "tc": [
+          "洲立影片發行（香港）有限公司是香港穩佔領導地位的發行公司，歷史悠久，信譽昭著，自1969年11月11日創立至今，已發行了超過千多部電影。",
+          "洲立影片是派拉蒙影片國際的本港及澳門發行代理。除了荷里活及外語電影外，洲立影片同時亦發行優質的華語電影，包括寰亞影片等。此外，洲立影片亦在美國、歐洲、日本及南韓等國際影片市場選購優質的獨立製作；如享譽國際動畫大師宮崎駿的「吉卜力工作室」的《崖上的波兒》及《蒼鷺與少年》等，進一步加強了本地發行的優勢。",
+          "洲立影片每年大約發行三十部影片，成績有目共睹，是本地有數的發行商之一。近年，洲立影片推出的派拉蒙影片的猛片有《壯志凌雲 : 獨行俠》、《職業特工隊：最終清算》、《超音鼠大電影》及《無聲絕境》系列等。此外，洲立影片近年亦積極拓展優質華語電影的發行工作，深受歡迎的有《給阿嬤的情書》、《九龍城寨之圍城》等叫好叫座的華語片。外語片方面，近年賣座的包括《飢餓遊戲》、《哥斯拉》及《多啦A夢》系列等。",
+          "憑著多年的豐富經驗，洲立無論在買片賣片、戲院發行及其它發行業務上的表現均極其專業，一直活躍於各個國際著名的電影市場，包括：康城影展、美國電影市場、釜山及東京國際電影節等。所有影片只要一經洲立選定，即會有一套妥善的整體發行計劃，將影片帶到香港市場；由對白翻譯到字幕製作、配音等全盤本地化工序，至安排上映日期及戲院陣容、策劃宣傳廣告，最終達至理想票房成績，洲立均有全方位的專業策略。洲立影片更會為每一部影片提供多元化的市場拓展及行銷機會，包括：影碟市場、收費電影頻道、及免費電視廣播等等，確保每一部影片在發行權生效的期限內，能透過各種管道介紹予更多觀眾欣賞。"
+        ],
+        "sc": [
+          "洲立影片发行（香港）有限公司是香港稳占领导地位的发行公司，历史悠久，信誉昭著，自1969年11月11日创立至今，已发行了超过千多部电影。",
+          "洲立影片是派拉蒙影片国际的本港及澳门发行代理。除了荷里活及外语电影外，洲立影片同时亦发行优质的华语电影，包括寰亚影片等。此外，洲立影片亦在美国、欧洲、日本及南韩等国际影片市场选购优质的独立制作；如享誉国际动画大师宫崎骏的「吉卜力工作室」的《崖上的波儿》及《苍鹭与少年》等，进一步加强了本地发行的优势。",
+          "洲立影片每年大约发行三十部影片，成绩有目共睹，是本地有数的发行商之一。近年，洲立影片推出的派拉蒙影片的猛片有《壮志凌云 : 独行侠》、《职业特工队：最终清算》、《超音鼠大电影》及《无声绝境》系列等。此外，洲立影片近年亦积极拓展优质华语电影的发行工作，深受欢迎的有《给阿嬷的情书》、《九龙城寨之围城》等叫好叫座的华语片。外语片方面，近年卖座的包括《饥饿游戏》、《哥斯拉》及《多啦A梦》系列等。",
+          "凭着多年的丰富经验，洲立无论在买片卖片、戏院发行及其它发行业务上的表现均极其专业，一直活跃于各个国际著名的电影市场，包括：康城影展、美国电影市场、釜山及东京国际电影节等。所有影片只要一经洲立选定，即会有一套妥善的整体发行计划，将影片带到香港市场；由对白翻译到字幕制作、配音等全盘本地化工序，至安排上映日期及戏院阵容、策划宣传广告，最终达至理想票房成绩，洲立均有全方位的专业策略。洲立影片更会为每一部影片提供多元化的市场拓展及行销机会，包括：影碟市场、收费电影频道、及免费电视广播等等，确保每一部影片在发行权生效的期限内，能透过各种管道介绍予更多观众欣赏。"
+        ]
+      },
+      "website": ""
+    },
+    {
+      "id": "mcl",
+      "code": "MCL",
+      "name": {
+        "en": "Multiplex Cinema Limited (MCL)",
+        "tc": "洲立影藝有限公司 (MCL 戲院)",
+        "sc": "洲立影艺有限公司 (MCL 戏院)"
+      },
+      "tagline": {
+        "en": "Premier Cinema Circuit Across Hong Kong",
+        "tc": "遍佈全港的優質影院網絡",
+        "sc": "遍布全港的优质影院网络"
+      },
+      "paragraphs": {
+        "en": [
+          "Multiplex Cinema Limited (MCL) was formed in 1982 to provide audience with the best movie-going experience. MCL currently manages 14 prime cinema sites and 79 screens in Hong Kong. All of the MCL cinemas are located close to the MTR stations and easily accessible by the audience. Cinemas on the Island side there are Grand Windsor Cinema (Causeway Bay) and MCL Cyberport Cinema (Cyberport); on the Kowloon side there are K11 Art House and MCL The One Cinema (Tsim Sha Tsui), MCL AIRSIDE Cinema (Kai Tak), Festival Grand Cinema (Kowloon Tong), MCL Telford Cinema and MCL Amoy Cinema (both in Kowloon Bay), MCL Cheung Sha Wan Cinema (Cheung Sha Wan); in the New Territories there are STAR Cinema & MCL Metro City Cinema (both in Tseung Kwan O), MCL Green Code Cinema (Fanling) and Movie Town (Shatin); while there is MCL Citygate Cinema (Tung Chung) in the Outlying Islands District.",
+          "MCL Cinemas is always ahead of the curve, striving to provide Hong Kong audience with unprecedented cinema experience. MCL Cinemas is the first cinema circuit to introduce the Samsung’s 4K LED screen, “ Onyx Cinema LED”, “RealD Cinema”, “Boothless Projection” design, digital projection system and 3D cinema house in Hong Kong, continuously enhancing its audiovisual equipment in cinemas.",
+          "MCL Telford Cinema and Movie Town introduced the MX4D Motion Theaters in 2017 and 2018 respectively, featuring exclusive MX4D technology from the US with diverse motion effects that synchronize with actions on screen. The cinemas also set up a brand-new “House FX” Theater, which combines 4K laser projection system, Dolby Atmos Sound System and ButtKicker vibration seats to provide an enjoyable all-rounded cinema experience.",
+          "Apart from movie exhibition, MCL Cinemas is the first cinema circuit bringing live broadcasting programs to Hong Kong. There had been popular programs such as the live concerts of K-pop Idol group SEVENTEEN and solo member of BTS, the figure-skating performance of Japan’s “Ice Prince”, Yuzuru Hanyu. At the same time, international music concert films were showcased, featuring Taylor Swift, Beyoncé, and BLACKPINK, bringing the hype of fans to the cinemas! We also put forward cultural programs, such as “The Way he looks —The Early Works of Tony Leung Chiu-wai”, “The Mastermind - Stanley Kubrick Special Screenings”. Besides, we have been working closely with consulates and cultural organizations to run festivals and programs such as Japanese Film Selection, recorded staged drama performances, and the Metropolitan Opera series. With ever growing variety of contents, we strive to appeal to audiences of different profiles.",
+          "K11 Art House is located in K11 MUSEA 4/F, with 12 houses and a total of 1,708 seats. The cinema is inspired by Swiss Alps, decorated with vintage copper lights and earthy dark wood walls. It's the first Hong Kong cinema that uses IMAX laser, equipped with all the latest audiovisual technology, such as IMAX 12-channel IMMERSIVE Sound System and 4K RGB Laser for an extraordinary theatrical effect. As a multimedia event area, White Box works excellently as a venue and is well-equipped for multimedia performances and Black Box is a six-star VIP theatre that offers personalized film-watching experiences.",
+          "Being the largest cinema in the New Territories, Movie Town is situated in New Town Plaza, Shatin. The 3-storey cinema consists of 7 houses with more than 1,700 seats. It is designed with a theme using different forms of “Emoji” symbolizing various emotional touch where one can feel in the world of movies.",
+          "The cinema is located within an iconic standalone complex, with special features including the Hong Kong-first Samsung “Onyx Cinema LED”, “RealD Cinema”, “House FX” and “MX4D Motion Theatre”. Audiences can enjoy all kinds of dynamic cinematic experience ranging from a giant LED screen of lighting up to 146 FL of brightness, Dolby Atmos sound system, Bowers & Wilkins speakers, Buttkicker vibration seats and a motion theater that carries 11 special effects.",
+          "FESTIVAL GRAND CINEMA",
+          "FESTIVAL GRAND CINEMA is the flagship cinema of MCL. Located in the well-known Festival Walk at Kowloon Tong, the cinema comprises 7 regular houses and a VIP Suite on 3 levels, offering a total of 1,196 seats. The cinema is uniquely built with a modern AVANT-GARDE concept where one will be impressed by the intricate use of the gold-plated panels and the marble materials. To give the best possible cinematic experience to the audience, the cinema is equipped with the latest 4K projection system and state-of-the-art sound system.",
+          "Along with the regular choices of popcorn and soft drink, audiences can also indulge themselves in a wide range of special snacks such as cheese tart, truffle mushroom soup, crispy chocolate nuts chips, wine and beer while enjoying the movies.",
+          "MCL AIRSIDE Cinema is located at AIRSIDE, Kai Tak. It has 7 houses on 2 levels with 944 seats, including a LUXE Theatre with the revolutionary RealD Ultimate Screen measured 19 meters by 9 meters to deliver incredibly vivid visuals for both 2D and 3D movies. Paired with Dolby Atmos sound system, the LUXE Theatre brings a premium and immersive audio-visual experience to all movie enthusiasts. The design uses contrasting blue and orange as the main colors of the space, intentionally creating visual conflicts, reflecting the different perceptions brought by the environment under different perspectives, both on the body and spirit.",
+          "MCL The One Cinema, situated in the heart of Tsim Sha Tsui at The One, comprises 6 houses on 3 levels with 831 seats (including 807 seats and 24 wheelchair seats), ensuring that everyone can indulge in the ultimate cinematic experience. It is the first Hong Kong cinema using KRIX’s groundbreaking patented speaker, immersing audience in a world of pristine sound delight. The ambiance of cinema is infused with an aura of mystery and romance, accentuated by a mesmerizing purple color. Every corner showcases the fluidity of curved elements, creating a soothing and inviting atmosphere. These gentle contours resemble gracefully formed water droplets, symbolizing the profound connections forged between individuals through the magic of cinema. The 6 houses are strategically positioned across 3 different levels, providing spaciousness and comfort in every corner, providing customers an unrivaled and unforgettable leisure experience.",
+          "GRAND WINDSOR CINEMA",
+          "GRAND WINDSOR CINEMA is located in the Windsor House, Causeway Bay. The cinema has 3 houses and 246 seats and is of high accessibility with close proximity to the Causeway Bay MTR station. It is a boutique-style cinema decorated with modern and tasteful design. A giant LED screen is found in the lobby and all houses are equipped with genuine leather seats and state-of-the-art projection system. It is an ideal choice for audiences who want to escape from the hustle and bustle city for a great time to enjoy a good movie.",
+          "STAR CINEMA has 6 houses and 622 seats and is located at the shopping mall “Popcorn” in Tseung Kwan O MTR station. STAR Cinema has been serving the community since 2012 and is one of the most popular entertainment spots in the district. To enhance audiences’ cinema experience, STAR Cinema completed a major renovation in May 2020. Apart from installing 4K laser projectors and Bowers & Wilkins Hi-Fi grade speakers, the cinema also replaced the seats with genuine leather seats. In the past, special events such as the “STAR Academy” and the “STAR Academy Summer School” were carried out at STAR Cinema. These activities were very popular and had successfully drawn the participation of audiences from all walks of life.",
+          "MCL METRO CITY CINEMA",
+          "MCL METRO CITY CINEMA has 6 houses and 690 seats. After completing a major renovation in 2019, the size of screens, the seats and the legroom of the cinema are all enhanced with better design and comfort. The audio-visual system of the cinema has been installed with the latest technology including Dolby 7.1 surround sound system and 4K laser projection system. The design of the cinema is contemporary. The use of wood material and the rosy gold metal has created an ambience that is warm and cozy.",
+          "MCL TELFORD CINEMA",
+          "Located at the heart of Kowloon Bay, MCL TELFORD CINEMA is a popular entertainment hub in the East Kowloon District with 6 houses and 789 seats. House 1 is a “MX4D Motion Theatre” with uniquely designed motion seats and 11 types of 4D effects matching exactly the movement on the screen. House 2 and House 3 (the “House FX”) are installed with Dolby Atmos sound system, Buttkicker vibration seats and 4K laser projection system. The perfect application of these audio-visual technology has brought to the audience a very pleasurable movie watching experience.",
+          "With the concept of “café within the cinema”, MCL Telford Cinema has joint-hand with the Lai Sun Dining team to set up a signature food and dining outlet -“Sun’s Bazaar” and “KiKi Tea”. Serving Asian dishes like steam rice roll, rice casseroles, KiKi noodles and the bubble tea, the outlet is well loved by cinema goers where they can grab a quick and delicious meal before or after a movie.",
+          "MCL GREEN CODE CINEMA",
+          "MCL GREEN CODE CINEMA in Fanling consists of 3 houses and 273 seats. All of them are equipped with the Dolby 7.1 surround sound system and a “Boothless Projection” set up that can support 2D and 3D exhibition. Cinema seats are installed in a stadium platform with relaxing legroom to give an impaired sightline and best comfort to the audience. The design of the cinema is delightful and stylish with highlights on the extensive use of natural wooden plates. Due to its very convenient location, MCL Green Code Cinema has become very popular to movie-goers in the neighborhoods.",
+          "MCL CHEUNG SHA WAN CINEMA",
+          "MCL CHEUNG SHA WAN CINEMA is located in Sham Shui Po of the West Kowloon district. It consists of 4 houses and 418 seats. The cinema houses are designed with stadium seating and the screen sizes are very impressive. All of them are equipped with 4K projection system, Dolby 7.1 surround sound system and Bowers & Wilkins Hi-Fi grade speakers that can support exhibition of excellent standard. The cinema lobby is spacious and is designed with a unique theme of an “industrial look” where the details and the choices of materials used are closely resembling a working factory.",
+          "MCL CYBERPORT CINEMA",
+          "Opened in the mid of June 2020, MCL Cyberport Cinema has 4 houses (1 Luxe, 1 Family House and 2 House FX) with over 800 seats in total. Aiming to be “A Cinema for ALL”, the Family House makes it possible for families with lots of members sitting together whereas the two-seaters design fits perfectly for dating couples. MCL has also brought in a LUXE theatre with giant screen to Cyberport, the first of its kind in Hong Kong. Apart from the regular choices of popcorn and soft drinks, the cinema also offers a specially designed Family Combo with various snacks of your choice.",
+          "MCL CITYGATE CINEMA",
+          "MCL Citygate Cinema is designed with a simple and natural style, providing a spacious and comfortable environment for the audience. There are 4 houses with a total of 673 seats. In addition to the newly designed theater environment and facilities, each house in MCL Citygate is equipped with a 4K laser projector and Dolby 7.1 surround sound stereo while house 1 is also powered with Dolby Atmos. In MCL Citygate Cinema, quality comes to life with invigorating sight and sound.",
+          "Featuring a light Industrial and minimalist design, MCL Amoy Cinema consists of 3 houses with more than 600 seats. All of them are equipped with 4K laser projector and Dolby 7.1 surround sound stereo while house 1 is also powered with Dolby Atmos, providing audiences with a diversified and high quality audio-visual enjoyment."
+        ],
+        "tc": [
+          "洲立影藝有限公司成立於1982年，一直致力為影迷提供最佳的觀影享受。洲立影藝現正管理14間影院，共79個影廳，遍佈全香港，鄰近港鐵站，地段優越，交通便利。其中包括位於港島區銅鑼灣的皇室戲院及數碼港的MCL數碼港戲院；九龍區則有尖沙咀的K11 ART HOUSE及MCL The One 戲院、啟德的MCL AIRSIDE戲院、九龍塘的FESTIVAL GRAND CINEMA、九龍灣的MCL德福戲院與MCL淘大戲院、長沙灣的MCL長沙灣戲院；於新界區包括將軍澳的STAR CINEMA和MCL新都城戲院、逸峯廣場的MCL粉嶺戲院及座落於沙田新城市廣場的MOVIE TOWN；而離島區則有東涌的MCL東薈城戲院。",
+          "MCL戲院一向領先潮流，務求帶給香港觀眾前所未有的觀影樂趣。MCL戲院是香港首家引入Samsung最新4K超高清影院LED螢幕─「Onyx Cinema LED」、全制式RealD Cinema 、「無機房」戲院設計及裝設數碼投映系統與3D立體影院的院線，積極加強戲院影音設備及聲畫質素。",
+          "MCL德福戲院及Movie Town引入美國MX4D技術，分別於2017及2018年設立MX4D動感影院，此院設有多種配合電影場景而設的體感效果，讓戲迷看戲時猶如置身其中，另外亦設立全新概念「House FX」影院，讓影迷能同時感受到先進的4K激光放映設備、杜比全景聲音效及ButtKicker震動座椅，堪稱是涵蓋視覺、聽覺及動感的多元化娛樂體驗。",
+          "節目安排上，MCL戲院亦是香港首間戲院為本地觀眾引入不同娛樂直播節目，近年來，防彈少年團、SEVENTEEN等韓國人氣偶像演唱會、日本「花滑王子」羽生結弦的多個精彩滑冰現場直播等都大受歡迎，更有國際級歌手的演唱會及紀錄片放映，如Taylor Swift、Beyoncé和BLACKPINK等，均帶來粉絲狂熱。除流行及娛樂節目之外，MCL戲院亦致力推動文化節目，包括主題重映之「梁朝偉早期作品選映」及「大師之「癲」──史丹利．寇比力克專題放映」等；另外，我們亦與不同國家領事館及藝文團體合辦放映，如日本映畫選、舞台劇及大都會歌劇放映等。這些多元化特備節目，均受到不同界別觀眾的支持及愛戴。",
+          "K11 Art House位於K11 MUSEA 4樓，設 12 個影院共1,708個座位，整間戲院以瑞士山屋大宅作設計主題，用上復古石磚牆，再配以古堡燭台燈飾，極具歐陸味道。其中最具特色為全港首間的IMAX Laser影院，投影為Barco專為IMAX影院而訂製的獨有4K RGB數碼投影機種，配上12聲道Immersive環繞聲系統，讓觀眾可以享受前所未有的聲畫效果。另外更設有多功能影院「White Box」及VIP影院「Black Box」，前者設有表演舞台設備，包括摺合式活動舞台、舞台電腦燈光及音控系統，適合作放映座談會、商務演講以至藝術表演場地等；後者則設有豪華梳化座位、獨立洗手間及休息區，提供6星級的專貴體驗。",
+          "新界區最大規模的戲院MOVIE TOWN位於沙田新城市廣場，合共三層，設有7間影廳，提供逾1,700 個座位。Movie Town的設計採用了不同面貌的「Emoji」，活靈活現地演繹出在電影世界中，能觸動觀眾心靈的不同感受。而在放映方面，則包括全港首間Samsung「Onyx Cinema LED」、全制式「RealD Cinema」、「House FX」影院及「MX4D 動感影院」。觀眾從中可體驗到最優質的影視享受，如高達146流明的超高清LED螢幕，集合RealD最新科技的影視配套、杜比全景聲音效、Bowers & Wilkins 專業揚聲器、Buttkicker震動座椅及可隨電影情節產生11種不同特效的MX4D動感戲院，可謂多姿多彩，應有盡有。",
+          "FESTIVAL GRAND CINEMA",
+          "FESTIVAL GRAND CINEMA座落於九龍塘又一城，全院樓高三層，共有7間影廳及1個貴賓影院，座位數目達1,196個，是MCL院線的旗艦戲院。Festival Grand Cinema採用「AVANT-GARDE美學」概念設計，新穎時尚，個性獨特，以金色為主題，配襯天然雲石，突顯高貴氣派，令人耳目一新，加上4K高清數碼投影機等高端的影音設備，令觀眾享受到既尊貴又舒適的觀影體驗。FESTIVAL GRAND CINEMA更提供一系列的特色小食，如芝士撻，松露蘑菇湯，朱古力果仁脆片，餐酒及啤酒等，為觀眾提供爆谷汽水以外的更多選擇。",
+          "MCL AIRSIDE 戲院位於啟德AIRSIDE，影院共佔2層，全院戲院共7個影廳，提供共944個座位，更引入LUXE: A RealD Experience巨幕影院，內置19米乘9米的革命性RealD 終極銀幕（RealD Ultimate Screen），令院內觀眾從任何位置，皆可欣賞到清晰影像。配合杜比全景聲音響系統，呈現的聲、光、畫都是倍數躍升的頂級巨幕體驗。戲院設計以藍橙撞色作為空間主色，刻意營造視覺衝擊，反映相同環境在不同視角之下，帶來身體與精神上的差異化感知。",
+          "MCL The One 戲院位於尖沙咀The One，影院共佔3層，全院戲院共6個影廳，共831個座位（包括807個舒適座位及24個輪椅座位），率先引入全港首次採用的Krix專利技術揚聲器，為全影院的觀眾提供更清晰的影音享受。戲院設計上，採用神秘而浪漫的紫色為基調，增強空間的探索感；在空間設計上，戲院內無處不在的弧形視覺主題，其柔軟形態不但帶來令人放鬆、舒適的視覺感受，彷似從個體聚合而成的水滴，更象徵著人與人之間透過電影相遇連結。6個影廳分佈於3個不同層數，無論於影廳或是大堂都可盡享寬敞的空間，為觀眾提供美好休閒時光的體驗。",
+          "座落於銅鑼灣皇室堡的皇室戲院共有3間影廳，246個座位，毗鄰銅鑼灣港鐵站，連接城中購物熱點，交通便利。皇室戲院採用精品戲院式的時尚設計，格調優雅，大堂設有超高清LED巨幕，而影廳則配備全真皮座位及最專業先進的影音設備，是觀眾在銅鑼灣鬧市中可悠閒地觀賞電影的最佳去處。",
+          "座落將軍澳港鐵站的PopCorn商場內，共有6間影廳，622個座位。由2012年起投入服務，深受觀眾歡迎，成為區內娛樂熱點。為優化觀影環境，STAR Cinema已於2020年5月完成翻新工程。今天的STAR Cinema煥然一新，不但引進4K激光投影機和Bowers & Wilkins專業Hi-Fi級揚聲器等影音設備，更不計成本將原有的座椅更換為真皮座椅，令觀眾可以更舒適地欣賞電影。STAR Cinema過去舉辦「STAR Academy」及「STAR Academy Summer School」等電影活動，吸引到不同類別的觀眾參予，及與嘉賓進行互動及交流，成功跳出戲院只限用作播放電影用途的框架。",
+          "MCL新都城戲院共有6間影廳，690個座位。於2019年完成裝修之後，銀幕、座位、行距全面升級，設計及舒適度更勝從前。所有影廳均備有杜比7.1數碼環迴立體聲系統，而其中更採用4K激光放映設備，令高清畫面的細緻度大大提升。戲院設計採用色調柔和的木材建築，與玫瑰金屬裝飾互相暉映，散發高雅時尚的氣息。",
+          "位於九龍灣的MCL德福戲院有6間影廳, 合共有789座位，乃東九龍區內的娛樂焦點。1院為「MX4D動感影院」，提供11種能配合電影情節而設定的4D特效，加上可作多方向搖動的座椅，觀眾可愉快地體驗到一場無比真實的全感官電影旅程。2院及3院命名為「House FX」，其中採用了杜比全景聲音效、Buttkicker震動座椅及4K激光放映設備，是在涵蓋視、聽及觸覺效果上的完美組合。 為配合「集娛樂及飲食於一身」的營運概念，MCL德福戲院與麗新餐飲食團隊攜手合作，引進廣受年青顧客歡迎的餐飲品牌「茶.米」及「KiKi茶」，令戲迷於觀賞電影之前後，可快捷方便地品嚐各款東南亞美饌如自製手磨米漿滑腸粉、特式釜飯、KiKi伴麵及珍珠奶茶等。",
+          "「MCL粉嶺戲院-逸峯廣場」共有3間影廳273個座位。全院採用杜比7.1數碼環迴立體聲系統及利用「無機房」系統操作，可兼容2D及3D數碼播放。影廳座椅以劇院階梯式無遮擋視野裝置，加上寬敞的行距，為觀眾提供了一個十分舒適的觀環影境。MCL粉嶺戲院在設計上運用了大量的天然木材，崇尚自然，充滿朝氣，加上位址適中，因此深受附近的居民歡迎。",
+          "MCL長沙灣戲院位於西九龍的深水埗區，設有4間影廳，418個劇院式階梯無遮擋視野座位，銀幕闊大，打造出的觀影的角度，恰到好處。全院設置4K高清數碼投影機，杜比7.1數碼環迴立體聲系統及Bowers & Wilkins專業Hi-Fi級揚聲器，為觀眾提供極優質的影音享受。戲院大堂空間寬敞，以「工業風」概念設計，利用了各種工業常用的原料，簡約配搭，令人耳目一新。",
+          "於2020年6月中成為MCL院線的成員，座落於港島南區的數碼港戲院設有4間影院，提供合共逾800個座位。以「A Cinema for All」的概念，戲院設有全港首間LUXE巨幕影院、House FX影院、家庭影院以及雙人座，無論觀眾是電影發燒友、雙雙對對的密友、或是一家幾口，都可以各適其適，得以滿足。戲院更首創自選家庭套裝餐飲，讓觀眾自由配搭美食選擇，享受多元化。",
+          "MCL東薈城戲院以簡約自然風設計，提供寬敞舒適的環境給觀眾，設有4個影廳，共673個座位。除了嶄新設計的戲院環境和設施外，MCL東薈城戲院的每間影廳均配備4K Laser投影機及杜比7.1環迴立體聲音響，而1院更設有杜比全景聲Dolby Atmos音響系統，務求令觀眾享受更高質的視聽體驗。",
+          "MCL淘大戲院以輕工業型格風設計，設有3個影廳，合共提供超過600個座位。所有影廳均配備Barco 4K 鐳射投影機及杜比7.1環迴立體聲音響；其中1 院更設有杜比全景聲Dolby Atmos環繞聲系統，極盡視聽之樂。"
+        ],
+        "sc": [
+          "洲立影艺有限公司成立于1982年，一直致力为影迷提供最佳的观影享受。洲立影艺现正管理14间影院，共79个影厅，遍布全香港，邻近港铁站，地段优越，交通便利。其中包括位于港岛区铜锣湾的皇室戏院及数码港的MCL数码港戏院；九龙区则有尖沙咀的K11 ART HOUSE及MCL The One 戏院、启德的MCL AIRSIDE戏院、九龙塘的FESTIVAL GRAND CINEMA、九龙湾的MCL德福戏院与MCL淘大戏院、长沙湾的MCL长沙湾戏院；于新界区包括将军澳的STAR CINEMA和MCL新都城戏院、逸峯广场的MCL粉岭戏院及座落于沙田新城市广场的MOVIE TOWN；而离岛区则有东涌的MCL东荟城戏院。",
+          "MCL戏院一向领先潮流，务求带给香港观众前所未有的观影乐趣。MCL戏院是香港首家引入Samsung最新4K超高清影院LED萤幕─「Onyx Cinema LED」、全制式RealD Cinema 、「无机房」戏院设计及装设数码投映系统与3D立体影院的院线，积极加强戏院影音设备及声画质素。",
+          "MCL德福戏院及Movie Town引入美国MX4D技术，分别于2017及2018年设立MX4D动感影院，此院设有多种配合电影场景而设的体感效果，让戏迷看戏时犹如置身其中，另外亦设立全新概念「House FX」影院，让影迷能同时感受到先进的4K激光放映设备、杜比全景声音效及ButtKicker震动座椅，堪称是涵盖视觉、听觉及动感的多元化娱乐体验。",
+          "节目安排上，MCL戏院亦是香港首间戏院为本地观众引入不同娱乐直播节目，近年来，防弹少年团、SEVENTEEN等韩国人气偶像演唱会、日本「花滑王子」羽生结弦的多个精彩滑冰现场直播等都大受欢迎，更有国际级歌手的演唱会及纪录片放映，如Taylor Swift、Beyoncé和BLACKPINK等，均带来粉丝狂热。除流行及娱乐节目之外，MCL戏院亦致力推动文化节目，包括主题重映之「梁朝伟早期作品选映」及「大师之「癫」──史丹利．寇比力克专题放映」等；另外，我们亦与不同国家领事馆及艺文团体合办放映，如日本映画选、舞台剧及大都会歌剧放映等。这些多元化特备节目，均受到不同界别观众的支持及爱戴。",
+          "K11 Art House位于K11 MUSEA 4楼，设 12 个影院共1,708个座位，整间戏院以瑞士山屋大宅作设计主题，用上复古石砖墙，再配以古堡烛台灯饰，极具欧陆味道。其中最具特色为全港首间的IMAX Laser影院，投影为Barco专为IMAX影院而订制的独有4K RGB数码投影机种，配上12声道Immersive环绕声系统，让观众可以享受前所未有的声画效果。另外更设有多功能影院「White Box」及VIP影院「Black Box」，前者设有表演舞台设备，包括折合式活动舞台、舞台电脑灯光及音控系统，适合作放映座谈会、商务演讲以至艺术表演场地等；后者则设有豪华梳化座位、独立洗手间及休息区，提供6星级的专贵体验。",
+          "新界区最大规模的戏院MOVIE TOWN位于沙田新城市广场，合共三层，设有7间影厅，提供逾1,700 个座位。Movie Town的设计采用了不同面貌的「Emoji」，活灵活现地演绎出在电影世界中，能触动观众心灵的不同感受。而在放映方面，则包括全港首间Samsung「Onyx Cinema LED」、全制式「RealD Cinema」、「House FX」影院及「MX4D 动感影院」。观众从中可体验到最优质的影视享受，如高达146流明的超高清LED萤幕，集合RealD最新科技的影视配套、杜比全景声音效、Bowers & Wilkins 专业扬声器、Buttkicker震动座椅及可随电影情节产生11种不同特效的MX4D动感戏院，可谓多姿多彩，应有尽有。",
+          "FESTIVAL GRAND CINEMA",
+          "FESTIVAL GRAND CINEMA座落于九龙塘又一城，全院楼高三层，共有7间影厅及1个贵宾影院，座位数目达1,196个，是MCL院线的旗舰戏院。Festival Grand Cinema采用「AVANT-GARDE美学」概念设计，新颖时尚，个性独特，以金色为主题，配衬天然云石，突显高贵气派，令人耳目一新，加上4K高清数码投影机等高端的影音设备，令观众享受到既尊贵又舒适的观影体验。FESTIVAL GRAND CINEMA更提供一系列的特色小食，如芝士挞，松露蘑菇汤，朱古力果仁脆片，餐酒及啤酒等，为观众提供爆谷汽水以外的更多选择。",
+          "MCL AIRSIDE 戏院位于启德AIRSIDE，影院共占2层，全院戏院共7个影厅，提供共944个座位，更引入LUXE: A RealD Experience巨幕影院，内置19米乘9米的革命性RealD 终极银幕（RealD Ultimate Screen），令院内观众从任何位置，皆可欣赏到清晰影像。配合杜比全景声音响系统，呈现的声、光、画都是倍数跃升的顶级巨幕体验。戏院设计以蓝橙撞色作为空间主色，刻意营造视觉冲击，反映相同环境在不同视角之下，带来身体与精神上的差异化感知。",
+          "MCL The One 戏院位于尖沙咀The One，影院共占3层，全院戏院共6个影厅，共831个座位（包括807个舒适座位及24个轮椅座位），率先引入全港首次采用的Krix专利技术扬声器，为全影院的观众提供更清晰的影音享受。戏院设计上，采用神秘而浪漫的紫色为基调，增强空间的探索感；在空间设计上，戏院内无处不在的弧形视觉主题，其柔软形态不但带来令人放松、舒适的视觉感受，彷似从个体聚合而成的水滴，更象征着人与人之间透过电影相遇连结。6个影厅分布于3个不同层数，无论于影厅或是大堂都可尽享宽敞的空间，为观众提供美好休闲时光的体验。",
+          "座落于铜锣湾皇室堡的皇室戏院共有3间影厅，246个座位，毗邻铜锣湾港铁站，连接城中购物热点，交通便利。皇室戏院采用精品戏院式的时尚设计，格调优雅，大堂设有超高清LED巨幕，而影厅则配备全真皮座位及最专业先进的影音设备，是观众在铜锣湾闹市中可悠闲地观赏电影的最佳去处。",
+          "座落将军澳港铁站的PopCorn商场内，共有6间影厅，622个座位。由2012年起投入服务，深受观众欢迎，成为区内娱乐热点。为优化观影环境，STAR Cinema已于2020年5月完成翻新工程。今天的STAR Cinema焕然一新，不但引进4K激光投影机和Bowers & Wilkins专业Hi-Fi级扬声器等影音设备，更不计成本将原有的座椅更换为真皮座椅，令观众可以更舒适地欣赏电影。STAR Cinema过去举办「STAR Academy」及「STAR Academy Summer School」等电影活动，吸引到不同类别的观众参予，及与嘉宾进行互动及交流，成功跳出戏院只限用作播放电影用途的框架。",
+          "MCL新都城戏院共有6间影厅，690个座位。于2019年完成装修之后，银幕、座位、行距全面升级，设计及舒适度更胜从前。所有影厅均备有杜比7.1数码环回立体声系统，而其中更采用4K激光放映设备，令高清画面的细致度大大提升。戏院设计采用色调柔和的木材建筑，与玫瑰金属装饰互相晖映，散发高雅时尚的气息。",
+          "位于九龙湾的MCL德福戏院有6间影厅, 合共有789座位，乃东九龙区内的娱乐焦点。1院为「MX4D动感影院」，提供11种能配合电影情节而设定的4D特效，加上可作多方向摇动的座椅，观众可愉快地体验到一场无比真实的全感官电影旅程。2院及3院命名为「House FX」，其中采用了杜比全景声音效、Buttkicker震动座椅及4K激光放映设备，是在涵盖视、听及触觉效果上的完美组合。 为配合「集娱乐及饮食于一身」的营运概念，MCL德福戏院与丽新餐饮食团队携手合作，引进广受年青顾客欢迎的餐饮品牌「茶.米」及「KiKi茶」，令戏迷于观赏电影之前后，可快捷方便地品尝各款东南亚美馔如自制手磨米浆滑肠粉、特式釜饭、KiKi伴面及珍珠奶茶等。",
+          "「MCL粉岭戏院-逸峯广场」共有3间影厅273个座位。全院采用杜比7.1数码环回立体声系统及利用「无机房」系统操作，可兼容2D及3D数码播放。影厅座椅以剧院阶梯式无遮挡视野装置，加上宽敞的行距，为观众提供了一个十分舒适的观环影境。MCL粉岭戏院在设计上运用了大量的天然木材，崇尚自然，充满朝气，加上位址适中，因此深受附近的居民欢迎。",
+          "MCL长沙湾戏院位于西九龙的深水埗区，设有4间影厅，418个剧院式阶梯无遮挡视野座位，银幕阔大，打造出的观影的角度，恰到好处。全院设置4K高清数码投影机，杜比7.1数码环回立体声系统及Bowers & Wilkins专业Hi-Fi级扬声器，为观众提供极优质的影音享受。戏院大堂空间宽敞，以「工业风」概念设计，利用了各种工业常用的原料，简约配搭，令人耳目一新。",
+          "于2020年6月中成为MCL院线的成员，座落于港岛南区的数码港戏院设有4间影院，提供合共逾800个座位。以「A Cinema for All」的概念，戏院设有全港首间LUXE巨幕影院、House FX影院、家庭影院以及双人座，无论观众是电影发烧友、双双对对的密友、或是一家几口，都可以各适其适，得以满足。戏院更首创自选家庭套装餐饮，让观众自由配搭美食选择，享受多元化。",
+          "MCL东荟城戏院以简约自然风设计，提供宽敞舒适的环境给观众，设有4个影厅，共673个座位。除了崭新设计的戏院环境和设施外，MCL东荟城戏院的每间影厅均配备4K Laser投影机及杜比7.1环回立体声音响，而1院更设有杜比全景声Dolby Atmos音响系统，务求令观众享受更高质的视听体验。",
+          "MCL淘大戏院以轻工业型格风设计，设有3个影厅，合共提供超过600个座位。所有影厅均配备Barco 4K 镭射投影机及杜比7.1环回立体声音响；其中1 院更设有杜比全景声Dolby Atmos环绕声系统，极尽视听之乐。"
+        ]
+      },
+      "website": "https://www.mclcinema.com/"
+    },
+    {
+      "id": "papcl",
+      "code": "PAPC",
+      "name": {
+        "en": "Perfect Advertising & Production Co. Ltd.",
+        "tc": "荃美廣告有限公司",
+        "sc": "荃美广告有限公司"
+      },
+      "tagline": {
+        "en": "Entertainment Advertising, PR & Event Production",
+        "tc": "專業娛樂事業廣告、公關及大型活動製作",
+        "sc": "专业娱乐事业广告、公关及大型活动制作"
+      },
+      "paragraphs": {
+        "en": [
+          "Perfect Advertising & Production Company Limited (PAPC) is a professional advertising, promotion and production agency specializing in the entertainment industry. The company has two main sections – a full-service advertising and promotions agency and a production services division.",
+          "Since its establishment in 1983, PAPC has expanded from planning and executing promotional projects for the entire Intercontinental Group to handling press events, exhibitions, gala premiers and other large-scale promotional activities, along with large-scale advertising and media campaigns for major corporate clients. Thanks to its diversified expertise, PAPC has provided quality services for Paramount Pictures International, Shaw Brothers & TVB, China’s leading film company Huayi Brothers Pictures, Sotsu – the organizer of ‘C3 x Hobby Expo’ in Japan, and Costa Cruise. Starting from 2021, PAPC has been appointed by MCL circuit as the sole agent for the screen and cinema advertising, serves 16 cinemas sites and 90 screens.",
+          "Perfect Advertising",
+          "As the advertising service division of PAPC, Perfect Advertising specializes in creative advertising, design, strategic media planning, public relations, large-scale outdoor events and exhibitions among others. It creates market positioning solutions for each of its clients' products and implements the most effective media strategy, tailoring innovative designs aimed at delivery results.",
+          "PAPC's success has been widely recognized in the entertainment industry. It was proud to manage the promotion of \"The Magical World of Disneyland,\" a TV program hosted by the spokesperson of Hong Kong Disneyland. By decorating the space on the MTR platform screen doors and exteriors of the subway exits with creative execution, PAPC not only generated noise and drew public attention to the campaign, but it was also awarded an \"Excellent Promotion Campaign\" award from the MTR Corporation. PAPC was also appointed as the media planner for Hong Kong Disneyland's Sparkling Christmas campaign with zone domination displaying 3D creative at the MTR Central Station. This campaign received tremendous response and enabled Hong Kong Disneyland to win the Most Favorite Campaign (Passenger Voted) Gold Award, Tactical Campaign Silver Award and the Certificate for the Best Use of Power Zone.",
+          "In recent years, PAPC has taken a more active role in the local film industry. At the most profound event in Asia’s film industry, CineAsia, held in Hong Kong from 2009 to 2011, PAPC had been assigned to provide publicity operations for the Final Night Banquet and Awards Ceremony, and the event was widely covered by a large number of local media. In February of 2010, PAPC had the honor to be appointed as the organizer of the event to arrange press interviews for both the Hong Kong and Japanese media for the first “Mobile Suit Gundam Unicorn” World Premiere held in Hong Kong. From 2011 to 2013, one of the most celebrated events of anime and manga toys festivals in Japan, C3 x Hobby Expo, was held in Hong Kong and named as “C3 in Hong Kong”. PAPC has been invited to be the event’s local organizer for three consecutive years and was responsible for the event planning, sales and marketing, publicity, promotion and advertising campaign in Hong Kong.",
+          "Perfect Production",
+          "The production services division of PAPC is equipped with state-of-the-art technology so as to provide TVC production, electronic and 35mm print translation, dubbing, subtitling, video editing, mastering and duplication, DVD pre-production processing and digital recording services.",
+          "PAPC's advertising and production divisions are designed to provide the most cost-effective, one-stop services encompassing idea development, creative advertising, smart media buy and large-scale event promotion."
+        ],
+        "tc": [
+          "荃美廣告有限公司是一間專業的娛樂事業廣告、宣傳及製作公司，致力為客戶提供別具創意和達致理想成效的市場推廣方案，由廣告宣傳部（荃美廣告）及製作部（荃美製作）兩大部門組成。",
+          "由1983年成立至今，荃美從初期主力為同一集團的洲立影片發行公司策劃電影宣傳，發展至現時為整個集團，甚至集團以外的機構，提供多元化服務；包括：廣告宣傳、市場策劃、公關推廣、大型宣傳活動及展覽會的籌備及製作等。多間大型娛樂事業機構，如：派拉蒙影片國際、邵氏兄弟及無線電視、華誼兄弟(國內最具規模電影公司之一)、日本「C3日本動玩博覽」主辦機構 – 株式會社創通、及歌斯達郵輪等，均屬其客戶。自2021年開始，荃美更成為MCL院線的獨家廣告代理，為16間影院共90個影廳接洽及安排銀幕及戲院廣告。",
+          "荃美廣告在創作構思及設計、媒介策劃、公關宣傳、大型戶外活動及展覽等各方面，均擁有專業人才與知識，全力為產品準確定位，揀選最引人注目的宣傳媒介，度身訂做相應而具創意的廣告方案和設計。",
+          "荃美在創意和媒介策劃的出色表現，屢獲業界認同表揚。較早前，為宣傳迪士尼樂園大使張學友主持的電視節目《迪士尼樂園奇妙世界》，巧妙運用地鐵月台幕門和 通道配合特色設計，不但成功吸引市民大眾的注意，更被地鐵公司選為最出色的宣傳項目之一。其後，荃美為香港迪士尼樂園聖誕慶祝活動「迪士尼雪亮聖誕」擔任 媒介策劃，於港鐵中環站內擺設立體飄雪圖像，而該廣告最後不但入選最佳地鐵廣告大獎，更奪得最喜愛廣告(乘客選出) － 金獎；最佳策略性廣告－ 銀獎；及最佳廣告位置運用優異證書。",
+          "近年，荃美積極參與本地電影業界的各項大型活動。荃美於2009至2011年，連續三年為亞洲電影博覽會的閉幕晚會及頒獎典禮擔任公關策劃，安排各大傳媒採訪盛事。2010年2月，全球首個日本以外 的Gundam Unicorn首映禮，在香港隆重舉行，荃美榮獲委任為整個活動的籌劃者，同時負責統籌香港及日本傳媒的採訪工作。此外，由2011年至2013年，荃美更連續三年獲日本株式會社創通委任成為日本動漫展覽界元祖級盛事「C3日本動玩博覽」於香港的協辦單位，負責包辦該活動在香港的籌劃、銷售、宣傳及公關等工作。",
+          "荃美製作設有最先進完善的器材，全面提供電視廣告片製作、配音及字幕製作、影帶剪接、母帶製成及複製、DVD前期製作及數碼錄製服務，以及同時設有中文及多國語言對白翻譯。",
+          "荃美廣告及荃美製作兩大部門共同協力，務求為客戶以最低成本達到最高宣傳效益，將產品訊息成功送達目標觀眾，登入市場爭取商業佳績。"
+        ],
+        "sc": [
+          "荃美广告有限公司是一间专业的娱乐事业广告、宣传及制作公司，致力为客户提供别具创意和达致理想成效的市场推广方案，由广告宣传部（荃美广告）及制作部（荃美制作）两大部门组成。",
+          "由1983年成立至今，荃美从初期主力为同一集团的洲立影片发行公司策划电影宣传，发展至现时为整个集团，甚至集团以外的机构，提供多元化服务；包括：广告宣传、市场策划、公关推广、大型宣传活动及展览会的筹备及制作等。多间大型娱乐事业机构，如：派拉蒙影片国际、邵氏兄弟及无线电视、华谊兄弟(国内最具规模电影公司之一)、日本「C3日本动玩博览」主办机构 – 株式会社创通、及歌斯达邮轮等，均属其客户。自2021年开始，荃美更成为MCL院线的独家广告代理，为16间影院共90个影厅接洽及安排银幕及戏院广告。",
+          "荃美广告在创作构思及设计、媒介策划、公关宣传、大型户外活动及展览等各方面，均拥有专业人才与知识，全力为产品准确定位，拣选最引人注目的宣传媒介，度身订做相应而具创意的广告方案和设计。",
+          "荃美在创意和媒介策划的出色表现，屡获业界认同表扬。较早前，为宣传迪士尼乐园大使张学友主持的电视节目《迪士尼乐园奇妙世界》，巧妙运用地铁月台幕门和 通道配合特色设计，不但成功吸引市民大众的注意，更被地铁公司选为最出色的宣传项目之一。其后，荃美为香港迪士尼乐园圣诞庆祝活动「迪士尼雪亮圣诞」担任 媒介策划，于港铁中环站内摆设立体飘雪图像，而该广告最后不但入选最佳地铁广告大奖，更夺得最喜爱广告(乘客选出) － 金奖；最佳策略性广告－ 银奖；及最佳广告位置运用优异证书。",
+          "近年，荃美积极参与本地电影业界的各项大型活动。荃美于2009至2011年，连续三年为亚洲电影博览会的闭幕晚会及颁奖典礼担任公关策划，安排各大传媒采访盛事。2010年2月，全球首个日本以外 的Gundam Unicorn首映礼，在香港隆重举行，荃美荣获委任为整个活动的筹划者，同时负责统筹香港及日本传媒的采访工作。此外，由2011年至2013年，荃美更连续三年获日本株式会社创通委任成为日本动漫展览界元祖级盛事「C3日本动玩博览」于香港的协办单位，负责包办该活动在香港的筹划、销售、宣传及公关等工作。",
+          "荃美制作设有最先进完善的器材，全面提供电视广告片制作、配音及字幕制作、影带剪接、母带制成及复制、DVD前期制作及数码录制服务，以及同时设有中文及多国语言对白翻译。",
+          "荃美广告及荃美制作两大部门共同协力，务求为客户以最低成本达到最高宣传效益，将产品讯息成功送达目标观众，登入市场争取商业佳绩。"
+        ]
+      },
+      "website": ""
+    },
+    {
+      "id": "itl",
+      "code": "IL",
+      "name": {
+        "en": "Intertainment Limited",
+        "tc": "網樂傳訊有限公司",
+        "sc": "网乐传讯有限公司"
+      },
+      "tagline": {
+        "en": "Digital Media & Online Ticketing Platform",
+        "tc": "互聯網娛樂資訊及網上購票服務",
+        "sc": "互联网娱乐资讯及网上购票服务"
+      },
+      "paragraphs": {
+        "en": [
+          "In line with the Group's mission to distribute all forms of entertainment through all channels, Intertainment Limited was created in 2000 to sell and promote the Group's products through the Internet. To this end, one of Intertainment's primary projects is the development of MovieSuper.com, a website which serves as an all-in-one movie database and a source of infotainment and e-commerce, while at the same time offering an online purchasing service for tickets to MCL cinemas in Hong Kong and mainland China.",
+          "Online Ticketing Service",
+          "As part of its objective to provide a one-stop service, Intertainment Limited in collaboration with its sister company MCL, has launched a state-of-the-art on-line cinema ticketing service, called MCLCinema.com. Boasting one of the most advanced and easy-to-use on-line cinema ticketing systems, MCLCinema.com lets users purchase reserved-seat cinema tickets via the Internet. With MCLCinema.com, booking tickets is as easy as a click of the mouse."
+        ],
+        "tc": [
+          "網樂傳訊有限公司成立於2000年，以開拓集團於國際互聯網市場的商貿發展及宣傳推廣活動。公司的基本業務是透過這個互動媒體，在網上以簡化易用的方式，提供優質電影和娛樂的資訊、服務、產品及有效市場宣傳渠道；並以先進的網絡技術，於2005年為旗艦網站MovieSuper.com作功能及設計上的全面革新，提供更優質及方便的服務。",
+          "由網樂傳訊與洲立影藝聯合出品的MovieSuper網上購票服務（又稱為MCLCinema.com）是集團網上一站式服務的另一重要骨幹，利用最先進及易用的在線票務系統，讓觀眾透過網站預訂戲票。有了MovieSuper網上購票服務，訂票只需一按滑鼠，輕而易舉。"
+        ],
+        "sc": [
+          "网乐传讯有限公司成立于2000年，以开拓集团于国际互联网市场的商贸发展及宣传推广活动。公司的基本业务是透过这个互动媒体，在网上以简化易用的方式，提供优质电影和娱乐的资讯、服务、产品及有效市场宣传渠道；并以先进的网络技术，于2005年为旗舰网站MovieSuper.com作功能及设计上的全面革新，提供更优质及方便的服务。",
+          "由网乐传讯与洲立影艺联合出品的MovieSuper网上购票服务（又称为MCLCinema.com）是集团网上一站式服务的另一重要骨干，利用最先进及易用的在线票务系统，让观众透过网站预订戏票。有了MovieSuper网上购票服务，订票只需一按滑鼠，轻而易举。"
+        ]
+      },
+      "website": "https://www.moviesuper.com/"
+    }
+  ],
+  "news": [
+    {
+      "id": "news-ifdl-1",
+      "category": "IFDL",
+      "date": "2025-11",
+      "title": {
+        "en": "THE HUNGER GAMES: SUNRISE ON THE REAPING",
+        "tc": "《飢餓遊戲前傳：黎明反擊》",
+        "sc": "《饥饿游戏前传：黎明反击》"
+      },
+      "summary": {
+        "en": "Distributed by Intercontinental Film Distributors (HK) Ltd. in Hong Kong.",
+        "tc": "由洲立影片發行（香港）有限公司呈獻的最新矚目鉅獻。",
+        "sc": "由洲立影片发行（香港）有限公司呈献的最新瞩目巨献。"
+      }
+    },
+    {
+      "id": "news-mcl-1",
+      "category": "MCL",
+      "date": "2024-10",
+      "title": {
+        "en": "MCL Exclusively Presents My Dearest Fu Bao, featuring a Meet-and-Greet with Grampa Kang",
+        "tc": "MCL 獨家上映《再‧見熊貓福寶》主角姜爺爺親身出席觀眾見面場",
+        "sc": "MCL 独家上映《再‧见熊猫福宝》主角姜爷爷亲身出席观众见面场"
+      },
+      "summary": {
+        "en": "Special exclusive screening and meet-and-greet event at MCL Cinemas.",
+        "tc": "MCL 戲院獨家呈獻《再‧見熊貓福寶》，並邀得姜爺爺親臨香港與觀眾見面。",
+        "sc": "MCL 戏院独家呈献《再‧见熊猫福宝》，并邀得姜爷爷亲临香港与观众见面。"
+      }
+    },
+    {
+      "id": "news-mcl-2",
+      "category": "MCL",
+      "date": "2023-09",
+      "title": {
+        "en": "MCL AIRSIDE Cinema Opening",
+        "tc": "MCL AIRSIDE 戲院正式啟航",
+        "sc": "MCL AIRSIDE 戏院正式启航"
+      },
+      "summary": {
+        "en": "MCL opens its flagship cinema at Kai Tak AIRSIDE with state-of-the-art projection and sound.",
+        "tc": "位於啟德 AIRSIDE 的全新 MCL 戲院正式開幕，配備頂尖影音設備。",
+        "sc": "位于启德 AIRSIDE 的全新 MCL 戏院正式开幕，配备顶尖影音设备。"
+      }
+    },
+    {
+      "id": "news-mcl-3",
+      "category": "MCL",
+      "date": "2023-08",
+      "title": {
+        "en": "MCL The ONE Cinema Grand Opening",
+        "tc": "MCL The ONE 戲院閃亮登場",
+        "sc": "MCL The ONE 戏院闪亮登场"
+      },
+      "summary": {
+        "en": "Bringing a refreshed cinema experience to Tsim Sha Tsui.",
+        "tc": "為尖沙咀區觀眾帶來嶄新優質觀影體驗。",
+        "sc": "为尖沙咀区观众带来崭新优质观影体验。"
+      }
+    },
+    {
+      "id": "news-papc-1",
+      "category": "PAPC",
+      "date": "2019-02",
+      "title": {
+        "en": "Co-organizing the most anticipated Japanese ACG Extravaganza: C3AFA HONG KONG 2019",
+        "tc": "協辦全城期待日本動漫盛事：「C3AFA HONG KONG 2019」",
+        "sc": "协办全城期待日本动漫盛事：「C3AFA HONG KONG 2019」"
+      },
+      "summary": {
+        "en": "Celebrating the 10th anniversary with vim and vigor at HKCEC.",
+        "tc": "假香港會議展覽中心盛大舉行，慶祝十週年誌慶。",
+        "sc": "假香港会议展览中心盛大举行，庆祝十周年志庆。"
+      }
+    },
+    {
+      "id": "news-ighl-1",
+      "category": "IGHL",
+      "date": "2018-03",
+      "title": {
+        "en": "Celluloid Junkie's Top 50 Women in Global Cinema",
+        "tc": "「全球電影院最頂尖的50位女士」名單",
+        "sc": "「全球电影院最顶尖的50位女士」名单"
+      },
+      "summary": {
+        "en": "On 8 March 2018 (International Women's Day), Celluloid Junkie published its third annual Top 50 Women in Global Cinema list.",
+        "tc": "2018年3月8日，Celluloid Junkie 刊登了年度「全球電影院最頂尖的50位女士」名單。",
+        "sc": "2018年3月8日，Celluloid Junkie 刊登了年度「全球电影院最顶尖的50位女士」名单。"
+      }
+    },
+    {
+      "id": "news-ighl-2",
+      "category": "IGHL",
+      "date": "2014-11",
+      "title": {
+        "en": "Charity Walkathon 2014 in Celebration of 45th Anniversary",
+        "tc": "寰亞洲立集團慶祝 45 週年舉辦慈善步行日",
+        "sc": "寰亚洲立集团庆祝 45 周年举办慈善步行日"
+      },
+      "summary": {
+        "en": "Intercontinental Group organized a charity walkathon to celebrate its 45th anniversary.",
+        "tc": "集團上下齊心參與慈善步行日，慶祝成立四十五週年並回饋社會。",
+        "sc": "集团上下齐心参与慈善步行日，庆祝成立四十五周年并回馈社会。"
+      }
+    },
+    {
+      "id": "news-ighl-3",
+      "category": "IGHL",
+      "date": "2013-12",
+      "title": {
+        "en": "CineAsia 2013 Lifetime Achievement Award in Distribution",
+        "tc": "亞洲電影博覽會 2013 頒發「電影發行終身成就大獎」",
+        "sc": "亚洲电影博览会 2013 颁发「电影发行终身成就大奖」"
+      },
+      "summary": {
+        "en": "CineAsia 2013 honored Intercontinental Group Holdings Limited's Terry Lai and Rigo Jesu with Lifetime Achievement Award in Distribution.",
+        "tc": "亞洲電影博覽會 2013 表揚寰亞洲立集團有限公司之黎筱娉及謝里歌，頒發「電影發行終身成就大獎」。",
+        "sc": "亚洲电影博览会 2013 表扬寰亚洲立集团有限公司之黎筱娉及谢里歌，颁发「电影发行终身成就大奖」。"
+      }
+    }
+  ],
+  "contacts": [
+    {
+      "id": "ighl",
+      "division": {
+        "en": "Intercontinental Group Holdings Ltd.",
+        "tc": "寰亞洲立集團有限公司",
+        "sc": "寰亚洲立集团有限公司"
+      },
+      "address": {
+        "en": "Unit 1, 27/F., Wyler Centre, Phase 2, 200 Tai Lin Pai Road, Kwai Chung, New Territories, Hong Kong",
+        "tc": "香港新界葵涌大連排道200號偉倫中心第二期27樓前座",
+        "sc": "香港新界葵涌大连排道200号伟伦中心第二期27楼前座"
+      },
+      "tel": "(852) 2481 6693",
+      "fax": "(852) 2481 6377 / (852) 2481 6594",
+      "email": "Contact_IGHL@intercontinental.com.hk",
+      "contacts": {
+        "en": [
+          "Mr. Roberto Lai Suarez, Chief Operating Officer"
+        ],
+        "tc": [
+          "施偉業先生（營運總監）"
+        ],
+        "sc": [
+          "施伟业先生（营运总监）"
+        ]
+      }
+    },
+    {
+      "id": "ifdl",
+      "division": {
+        "en": "Intercontinental Film Distributors (H.K.) Ltd.",
+        "tc": "洲立影片發行（香港）有限公司",
+        "sc": "洲立影片发行（香港）有限公司"
+      },
+      "address": {
+        "en": "Unit 1, 27/F., Wyler Centre, Phase 2, 200 Tai Lin Pai Road, Kwai Chung, New Territories, Hong Kong",
+        "tc": "香港新界葵涌大連排道200號偉倫中心第二期27樓前座",
+        "sc": "香港新界葵涌大连排道200号伟伦中心第二期27楼前座"
+      },
+      "tel": "(852) 2418 8866",
+      "fax": "(852) 2481 6377",
+      "email": "Contact_ifdl@intercontinental.com.hk",
+      "contacts": {
+        "en": [
+          "Mr. Michael Wong, Senior General Manager",
+          "Ms. Christine Tam, Senior General Manager",
+          "Ms. Geni Tang, Managing Director for Paramount Pictures International"
+        ],
+        "tc": [
+          "黃耀強先生（高級總經理）",
+          "譚佩儀小姐（高級總經理）",
+          "鄧美玲小姐（派拉蒙影片國際董事總經理）"
+        ],
+        "sc": [
+          "黄耀强先生（高级总经理）",
+          "谭佩仪小姐（高级总经理）",
+          "邓美玲小姐（派拉蒙影片国际董事总经理）"
+        ]
+      }
+    },
+    {
+      "id": "mcl",
+      "division": {
+        "en": "Multiplex Cinema Limited (MCL)",
+        "tc": "洲立影藝有限公司",
+        "sc": "洲立影艺有限公司"
+      },
+      "address": {
+        "en": "Unit 1, 27/F., Wyler Centre, Phase 2, 200 Tai Lin Pai Road, Kwai Chung, New Territories, Hong Kong",
+        "tc": "香港新界葵涌大連排道200號偉倫中心第二期27樓前座",
+        "sc": "香港新界葵涌大连排道200号伟伦中心第二期27楼前座"
+      },
+      "tel": "(852) 2418 8841",
+      "fax": "(852) 2481 6377",
+      "email": "Contact_mclcinema@intercontinental.com.hk",
+      "contacts": {
+        "en": [
+          "Ms. June Wong, General Manager",
+          "Ms. Christina Chong, Assistant General Manager"
+        ],
+        "tc": [
+          "黃寶珠小姐（總經理）",
+          "莊惠兒小姐（助理總經理）"
+        ],
+        "sc": [
+          "黄宝珠小姐（总经理）",
+          "庄惠儿小姐（助理总经理）"
+        ]
+      }
+    },
+    {
+      "id": "papcl",
+      "division": {
+        "en": "Perfect Advertising & Production Co. Ltd.",
+        "tc": "荃美廣告有限公司",
+        "sc": "荃美广告有限公司"
+      },
+      "address": {
+        "en": "Unit 1, 27/F., Wyler Centre, Phase 2, 200 Tai Lin Pai Road, Kwai Chung, New Territories, Hong Kong",
+        "tc": "香港新界葵涌大連排道200號偉倫中心第二期27樓前座",
+        "sc": "香港新界葵涌大连排道200号伟伦中心第二期27楼前座"
+      },
+      "tel": "(852) 2418 8813",
+      "fax": "(852) 2481 6377",
+      "email": "Contact_papc@intercontinental.com.hk",
+      "contacts": {
+        "en": [
+          "Enquiries & Advertising Services"
+        ],
+        "tc": [
+          "廣告及製作查詢"
+        ],
+        "sc": [
+          "广告及制作查询"
+        ]
+      }
+    }
+  ]
+}
